@@ -4,46 +4,95 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BHD 301 Final Project</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1> BHD 301 | Final Project </h1>
-    <h2> December, 2026 </h2>
-    <h3> Introduction </h3>
-    <p> Introduce your problem area and describe the central concepts 
-        of the lecture(s) that raised it. Focus on both the concepts 
-        from data science and humanities or psychology. </p>
-    <br>
-    <h3> Aims </h3>
-    <p> State what your group hopes to accomplish and why the 
-        question matters. </p>
-    <br>
-    <h3> Talking Points </h3>
-    <p> Pose your central question and report your ideas, 
-        disagreements, and next steps. </p>
-    <br> 
-    <h3> Annotated Reading List </h3>
-    <p> <details>
-        <summary> List 8-10 sources, including the presenter’s 
-            research, each with one or two sentences on why it 
-            matters to your group. </summary>
+
+    <nav class="navbar" aria-label="Main navigation">
         <ul>
-            <li>Source One</li>
-            <li>Source Two</li>
-            <li>Source ...</li>
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#aims">Aims</a></li>
+            <li><a href="#talking-points">Talking Points</a></li>
+            <li><a href="#reading-list">Reading List</a></li>
+            <li><a href="#get-involved">Get Involved</a></li>
+            <li><a href="#organizers">Organizers</a></li>
         </ul>
-        </details> </p>
-    <br>
-    <h3> How To Get Involved </h3>
-    <p>Invite others on campus to join, and explain what membership 
-        involves. Specifically, with which real-life resource(s) at 
-        UT or in Austin would you seek to engage? (how are you going 
-        to operationalize your group with other people beyond class, 
-        open ended question that tests creativity, do research on other 
-        possible collaborators in our austin environment, learn about the 
-        culture at UT, labs and student research, how can this topic extend 
-        beyond this class - from da professor) </p>
-    <br>
-    <h3> Organizers </h3>
-    <p> List each member with their major and role. </p>
+    </nav>
+
+    <header>
+        <h1> BHD 301 | Final Project </h1>
+        <h2> December, 2026 </h2>
+    </header>
+
+    <section id="introduction">
+        <h3> Introduction </h3>
+        <p> Introduce your problem area and describe the central concepts
+            of the lecture(s) that raised it. Focus on both the concepts
+            from data science and humanities or psychology. </p>
+    </section>
+
+    <section id="aims">
+        <h3> Aims </h3>
+        <p> State what your group hopes to accomplish and why the
+            question matters. </p>
+    </section>
+
+    <section id="talking-points">
+        <h3> Talking Points </h3>
+        <p> Pose your central question and report your ideas,
+            disagreements, and next steps. </p>
+    </section>
+
+    <section id="reading-list">
+        <h3> Annotated Reading List </h3>
+        <details>
+            <summary> List 8-10 sources, including the presenter’s
+                research, each with one or two sentences on why it
+                matters to your group. </summary>
+            <ul>
+                <li>Source One</li>
+                <li>Source Two</li>
+                <li>Source ...</li>
+            </ul>
+        </details>
+    </section>
+
+    <section id="get-involved">
+        <h3> How To Get Involved </h3>
+        <p> Invite others on campus to join, and explain what membership
+            involves. Specifically, with which real-life resource(s) at
+            UT or in Austin would you seek to engage? (how are you going
+            to operationalize your group with other people beyond class,
+            open ended question that tests creativity, do research on other
+            possible collaborators in our austin environment, learn about the
+            culture at UT, labs and student research, how can this topic extend
+            beyond this class - from da professor) </p>
+    </section>
+
+    <section id="organizers">
+        <h3> Organizers </h3>
+        <p> List each member with their major and role. </p>
+    </section>
+
+    <script>
+        // Highlight the nav link for the section currently in view
+        const links = document.querySelectorAll('.navbar a');
+        const sections = document.querySelectorAll('section');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    links.forEach((link) => {
+                        link.classList.toggle(
+                            'active',
+                            link.getAttribute('href') === '#' + entry.target.id
+                        );
+                    });
+                }
+            });
+        }, { rootMargin: '-40% 0px -55% 0px' });
+
+        sections.forEach((section) => observer.observe(section));
+    </script>
 </body>
 </html>
