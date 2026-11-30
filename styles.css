@@ -1,12 +1,10 @@
-@import url('https://googleapis.com');
-
 html {
     scroll-behavior: smooth;
 }
 
 body {
     margin: 0;
-    font-family: "Plus Jakarta Sans", sans-serif;
+    font-family: Garamond, serif;
     line-height: 1.6;
     color: #222;
 }
@@ -37,7 +35,6 @@ body {
     padding: 0.9rem 1rem;
     color: #fff;
     text-decoration: none;
-    font-family: system-ui, sans-serif;
     font-size: 0.95rem;
 }
 
