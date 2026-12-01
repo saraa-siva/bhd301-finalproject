@@ -57,11 +57,11 @@ section {
     max-width: 960px;
     margin: 0 auto;
     padding: 1.5rem 1rem;
+    border-color: #00224B;
+    border-width: 5px;
 }
 
 /* keeps headings from hiding under the sticky nav */
 section {
     scroll-margin-top: 4rem;
-    border-color: #00224B;
-    border-width: 5px;
 }
